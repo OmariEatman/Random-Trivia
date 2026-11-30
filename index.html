@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Random Trivia</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="carousel.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-current="page">Random Trivia</a>
+      <a href="#quizzes">All quizzes</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Random <span>Trivia</span></h1>
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured quizzes</h2>
+      <div class="carousel">
+        <button class="arrow" type="button" aria-label="Previous quiz" aria-controls="featured-quizzes" hidden>←</button>
+        <ul class="slides" id="featured-quizzes" aria-live="polite">
+          <li><a class="feature" href="quizzes/mixed.html"><span class="art" aria-hidden="true">🎲</span><span>Mixed Topics</span></a></li>
+          <li><a class="feature" href="quizzes/90s-rap-rnb.html"><span class="art" aria-hidden="true">📼</span><span>90s Rap n RnB</span></a></li>
+          <li><a class="feature" href="quizzes/general-history.html"><span class="art" aria-hidden="true">🏛️</span><span>General History</span></a></li>
+          <li><a class="feature" href="quizzes/geography.html"><span class="art" aria-hidden="true">🌍</span><span>Geography</span></a></li>
+          <li><a class="feature" href="quizzes/sports.html"><span class="art" aria-hidden="true">🏀</span><span>Sports</span></a></li>
+          <li><a class="feature" href="quizzes/games.html"><span class="art" aria-hidden="true">🎮</span><span>Games</span></a></li>
+          <li><a class="feature" href="quizzes/pop-culture.html"><span class="art" aria-hidden="true">🎬</span><span>Pop Culture</span></a></li>
+        </ul>
+        <button class="arrow" type="button" aria-label="Next quiz" aria-controls="featured-quizzes" hidden>→</button>
+      </div>
+    </section>
+    <section class="quiz-directory" aria-labelledby="quizzes">
+      <h2 id="quizzes">All quizzes</h2>
+      <ul class="quiz-list">
+        <li><a href="quizzes/mixed.html">Mixed Topics</a></li>
+        <li><a href="quizzes/90s-rap-rnb.html">90s Rap n RnB</a></li>
+        <li><a href="quizzes/general-history.html">General History</a></li>
+        <li><a href="quizzes/geography.html">Geography</a></li>
+        <li><a href="quizzes/sports.html">Sports</a></li>
+        <li><a href="quizzes/games.html">Games</a></li>
+        <li><a href="quizzes/pop-culture.html">Pop Culture</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
