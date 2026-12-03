@@ -4,7 +4,7 @@ The name of the website is Random Trivia
 Keys and passwords are read from environment variables and are never written in the code. The .env file is never committed.
 No file uploads. Images are referenced by URL.
 No sensitive personal data: home addresses, phone numbers, payment or health information.
-Planning on having at least 10 questions in total. They will be manually entered and empty questions should be left empty until a questions is added manually.
+Planning on having at least 10 questions in total. They will be manually entered and empty questions should be left empty until a questions is added manually. Do not create questions that are not entered manually.
 
 ## PAGES:
 Home Page: Displays site name as the heading. Should show links to the quizzes with each topic having its own quiz. There should also be a quiz where all topics can appear. Additionally the images should be in a carousel format that allows users to click an arrow to the side of each.
