@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pop Culture | Random Trivia</title>
   <link rel="stylesheet" href="../styles.css">
+  <script src="../questions.js" defer></script>
+  <script src="../quiz.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -13,9 +15,32 @@
       <a href="../index.html#quizzes">All quizzes</a>
     </nav>
   </header>
-  <main>
+  <main data-quiz="pop-culture">
     <h1>Pop Culture</h1>
-    <p>Quiz coming soon.</p>
+    <section class="quiz-panel" aria-labelledby="quiz-heading">
+      <h2 id="quiz-heading" tabindex="-1">Play quiz</h2>
+      <form id="quiz-form" hidden>
+        <p id="quiz-progress"></p>
+        <label for="quiz-answer" id="quiz-question"></label>
+        <input id="quiz-answer" type="text" autocomplete="off" required>
+        <button type="submit">Check answer</button>
+      </form>
+      <p id="quiz-feedback" role="status"></p>
+      <button id="quiz-next" type="button" hidden>Next question</button>
+      <form id="score-form" hidden>
+        <label for="nickname">Leaderboard nickname</label>
+        <input id="nickname" type="text" maxlength="24" autocomplete="off" required>
+        <button type="submit">Save score</button>
+      </form>
+      <button id="quiz-replay" type="button" hidden>Play again</button>
+    </section>
+    <section class="quiz-panel" aria-labelledby="leaderboard-heading">
+      <h2 id="leaderboard-heading">Leaderboard</h2>
+      <p>Scores are saved in this browser.</p>
+      <p id="leaderboard-empty">No scores yet.</p>
+      <ol id="leaderboard"></ol>
+    </section>
+    <noscript><p>Turn on JavaScript to play this quiz.</p></noscript>
     <a class="back-link" href="../index.html#quizzes">Browse quizzes</a>
   </main>
 </body>
